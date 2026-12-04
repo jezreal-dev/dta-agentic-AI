@@ -31,6 +31,9 @@
 
 ### Weeks 7 – 10: AWS Certified Cloud Practitioner (CLF-C02)
 - **AWS Console Signup:** [Register AWS Account](https://signin.aws.amazon.com/signup?request_type=register)
+- **Official AWS Documentation (Week 7):**
+  - [Amazon EBS Volume Types](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volume-types.html)
+  - [Amazon S3 Storage Classes](https://aws.amazon.com/s3/storage-classes/)
 - **Academy Guides (Maximus Academy Resources):**
   - **Week 07:** *AWS: Introduction* + Linux CLI → [`docs/week-07-linux-and-aws-foundations/README.md`](../docs/week-07-linux-and-aws-foundations/README.md)
   - **Week 08:** *AWS: Security Governance* → [`docs/week-08-aws-deployment-and-security/README.md`](../docs/week-08-aws-deployment-and-security/README.md)

@@ -18,12 +18,11 @@ Over the next 24 weeks, your squad will build a modern **Agentic Commerce System
 2. **The Seller Agent:** Acts as a virtual storefront assistant for independent suppliers—checking live inventory, qualifying leads using standard business frameworks (**BANT**), automatically replying to buyer negotiations within safe floor-price boundaries, and escalating unusual requests to a human.
 
 ### Why Agile for AI?
-In traditional software delivery (**Waterfall**), teams write a massive upfront specification, spend months coding in isolation, and deploy at the end. When enterprises tried building AI systems this way, it failed because **AI behavior is probabilistic and unpredictable**—models hallucinate, data is messy, and rigid upfront plans fail on day one.
+AI features can behave differently with different inputs, and it is hard to anticipate every case before trying them. Agile gives teams a way to build and check a feature in smaller steps:
 
-To build production AI in industry, teams use **Agile**:
 - Work in small, verifiable timeboxes (**Sprints**).
 - Separate **Functional Requirements** (*what the system does*) from **Non-Functional Requirements** (*how well and safely it behaves*).
-- Continuously run the AI delivery loop: $\text{Experiment} \longrightarrow \text{Evaluate} \longrightarrow \text{Improve}$.
+- Run a feedback loop: $\text{Experiment} \longrightarrow \text{Evaluate} \longrightarrow \text{Improve}$.
 
 ---
 

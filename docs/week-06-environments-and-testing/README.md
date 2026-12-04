@@ -1,4 +1,4 @@
-# Week 6: Pro Code — Environments, `.env` Config & `pytest`
+# Week 6: Environments, `.env` Config & `pytest`
 
 > **Phase 1 — Building the Engine**  
 > **Official Courseware:** [`mudit-khetan/eComMART/Week 6`](https://github.com/mudit-khetan/eComMART/tree/main/Week%206)  
@@ -6,9 +6,9 @@
 
 ---
 
-## Why This Week Matters for Agentic AI
+## What We Cover This Week
 
-Before handing control to an LLM (like Claude on AWS Bedrock), we must build **engineering safety nets**:
+Before connecting an LLM (such as Claude on AWS Bedrock), we set up a few basics:
 1. **Isolated Virtual Environments (`venv`):** Prevent dependency conflicts across projects.
 2. **Secret Management (`.env`):** Keep API keys (`ANTHROPIC_API_KEY`, AWS credentials) out of source code and GitHub (`SEC`).
 3. **Automated Testing (`pytest`):** Prove every deterministic agent tool works—including edge cases and error scenarios—*before* an AI agent calls it.

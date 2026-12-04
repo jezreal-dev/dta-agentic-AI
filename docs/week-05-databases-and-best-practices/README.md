@@ -1,4 +1,4 @@
-# Week 5: Databases & Best Practices — Giving the AI "Memory"
+# Week 5: Databases & Best Practices
 
 > **Phase 1 — Building the Engine**  
 > **Official Courseware:** [`mudit-khetan/eComMART/Week 5`](https://github.com/mudit-khetan/eComMART/tree/main/Week%205)  
@@ -6,9 +6,9 @@
 
 ---
 
-## Why This Week Matters for Agentic AI
+## What We Cover This Week
 
-Flat JSON and CSV files do not scale—concurrent writes corrupt data, and lookups require loading entire files into memory. **An AI agent without a database has amnesia.** By moving `eComMART` to **SQLite**, our Seller and Buyer agents gain persistent, queryable long-term memory for inventory, orders, and audit logs (`NFR-06`).
+JSON and CSV files work well for small examples. As an application grows, though, it becomes harder to update shared data safely and find just the records you need. This week uses **SQLite** to store eComMART products and other records between runs.
 
 ---
 

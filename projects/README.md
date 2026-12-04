@@ -1,10 +1,10 @@
 # eComMART Agentic Commerce System (`projects/`)
 
-This directory houses the source code for the **eComMART AI Engineering Squad's** two core agents and shared data layer, built progressively over the 24-week curriculum.
+This folder contains the eComMART code I’m building through the course. The seller-side tools and shared catalog are here now; the Buyer Agent is planned for a later sprint.
 
 ---
 
-## Architecture Overview
+## Planned System
 
 ```mermaid
 flowchart LR
@@ -32,6 +32,6 @@ flowchart LR
 
 | Directory | Agent / Component | Epics & Stories Covered | Current Modules |
 | :--- | :--- | :--- | :--- |
-| [`seller-agent/`](seller-agent/) | **Seller Agent** | `E1` (Story 1.1, 1.2) · `E2` (Story 2.1, 2.2, 2.3) | [`counter_offer.py`](seller-agent/counter_offer.py) |
-| [`buyer-agent/`](buyer-agent/) | **Buyer Agent** | `E3` (Story 3.1, 3.2) | Planned for Sprint 3 |
+| [`seller-agent/`](seller-agent/) | **Seller-side tools** | `E1` (Story 1.1, 1.2) · `E2` (Story 2.1, 2.2, 2.3) | [`counter_offer.py`](seller-agent/counter_offer.py), [`mini_agent_tool.py`](seller-agent/mini_agent_tool.py), [`catalog_db.py`](seller-agent/catalog_db.py), and `ecommart_notify/` |
+| [`buyer-agent/`](buyer-agent/) | **Buyer Agent** | `E3` (Story 3.1, 3.2) | Planned for a later sprint |
 | [`shared/`](shared/) | **Shared Data & Schemas** | Catalog, BANT, RFQ models | [`sample_catalog.json`](shared/sample_catalog.json) |

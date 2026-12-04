@@ -1,25 +1,22 @@
-# 24-Week Curriculum & Narrative Roadmap
+# 24-Week Curriculum Roadmap
 
 > **Program:** Agentic AI in Software Development Academy (Oct – Mar)  
-> **Overarching Scenario:** The **eComMART AI Engineering Squad**  
+> **Course Scenario:** The **eComMART AI Engineering Squad**
 
 ---
 
-## Why Agile for Agentic AI? (The Industry Challenge)
+## Why Agile for Agentic AI?
 
-In traditional software projects (**Waterfall**), teams receive a fixed set of requirements, spend months writing a massive specification, write the code, and deploy it. When enterprises tried building AI systems this way, it failed:
-- AI models are probabilistic and can hallucinate.
-- Real-world marketplace data is messy and unpredictable.
-- A rigid upfront plan becomes obsolete on day one of testing.
+AI features can behave differently with different inputs, and real marketplace data is rarely tidy. A plan made before trying the system can miss important cases. Agile gives the team a way to build in small steps, test what happens, and adjust as they learn.
 
-**The Industry Solution:** Build AI iteratively in short **Sprints** (1–4 weeks). Combine Scrum's planning rhythm with an AI-specific loop:
+The course pairs short **Sprints** with a simple loop:
 $$\text{Experiment} \longrightarrow \text{Evaluate} \longrightarrow \text{Improve}$$
 
 ---
 
 ## Phase 1: Building the Engine (Weeks 1 – 6)
 
-In the first 6 weeks on the eComMART AI Squad, no LLM is connected yet. An AI agent is just a brain—without deterministic tools ("hands"), persistent storage ("memory"), and strict guardrails ("rules"), it cannot safely operate a B2B marketplace.
+During the first six weeks, the focus is on the parts an AI application will rely on: Python tools, persistent data, and tests. The LLM comes later, after those pieces are in place.
 
 ### Week 1: Agile Fundamentals & Welcome to the Team
 - **The Story:** It is week one at eComMART. Leadership arrives with a vague idea: *"I want an AI that qualifies our leads and negotiates for our suppliers."*
@@ -44,8 +41,8 @@ In the first 6 weeks on the eComMART AI Squad, no LLM is connected yet. An AI ag
   - Git & Collaboration: Repositories, branches, commits, Pull Requests, code review checklists, merge conflict resolution.
   - Preparing Teams for AI Delivery: The 4 AI-ready habits (Run experiments, Log failure cases, Measurable success criteria, Human in the loop).
 
-### Week 3: Python 3 Foundations — Giving the AI "Hands"
-- **The Story:** Before an AI can "check order status" or "counter an offer," we need deterministic Python functions that execute the business logic and return structured data.
+### Week 3: Python 3 Foundations
+- **The Story:** Before an AI can check an order or counter an offer, Python functions need to handle those tasks and return predictable results.
 - **Demo Focus:** Writing Python scripts that categorize inputs and output structured Dictionaries/JSON—the exact data structures LLMs use for tool calling.
 - **Topics Covered:**
   - Python Basics: Variables and data types (`str`, `int`, `float`, `bool`, `None`).
@@ -54,8 +51,8 @@ In the first 6 weeks on the eComMART AI Squad, no LLM is connected yet. An AI ag
   - Programming Logic: `if/elif/else`, `for` and `while` loops, basic exception handling (`try/except`).
   - Functions: Parameters, return values, modular reusable functions as the foundation for future **Agent Tools**.
 
-### Week 4: Python OOP — Organizing the Mess
-- **The Story:** As our scripts grow, unstructured spaghetti code becomes fragile and impossible for an AI framework to maintain.
+### Week 4: Python OOP — Organizing Code
+- **The Story:** As the scripts grow, classes can help keep related data and behavior together and make the code easier to change.
 - **Demo Focus:** Transitioning to Object-Oriented Programming (OOP) by building a `ProductCatalog` class that loads and queries a JSON file of eComMART inventory.
 - **Topics Covered:**
   - Object-Oriented Python: Classes and objects, attributes and methods, `__init__`, encapsulation, and composition.
@@ -63,8 +60,8 @@ In the first 6 weeks on the eComMART AI Squad, no LLM is connected yet. An AI ag
   - File Handling: Reading, writing, and appending with `with open()`; text files, JSON, and CSV.
   - Configuration & Data: Loading configuration from JSON, saving application output, and gracefully handling file/parsing errors.
 
-### Week 5: Databases — Giving the AI "Memory"
-- **The Story:** Flat text files are slow and easily corrupted under concurrent access. If our Buyer Agent negotiates a quote or submits an RFQ, the system must remember it permanently. An AI without a database has amnesia.
+### Week 5: Databases
+- **The Story:** Files work for small examples, but they get awkward when several parts of an application need to read and update the same data. SQLite gives eComMART a place to store products, orders, and RFQs between runs.
 - **Demo Focus:** Moving from flat JSON files to a relational **SQLite** database, writing Python functions to insert, query, and update eComMART orders, RFQs, and inventory.
 - **Topics Covered:**
   - Database Fundamentals: Tables, rows, columns, primary keys, and persistent storage.
@@ -72,8 +69,8 @@ In the first 6 weeks on the eComMART AI Squad, no LLM is connected yet. An AI ag
   - Python Database Integration: `sqlite3` connections and cursors, parameterized queries (preventing SQL injection), transactions (`commit`), and exception handling.
   - Preparing for Agentic AI: Persistent state, execution history, audit logs (NFR-06), and long-term agent memory.
 
-### Week 6: Pro Code — Testing & Environments
-- **The Story:** Next phase, we connect real AI models. If an autonomous agent misfires, it could corrupt inventory or leak API credentials. We need professional engineering safety nets.
+### Week 6: Testing & Environments
+- **The Story:** Before connecting a model, we set up isolated Python environments, keep credentials out of the code, and test the tools the model may call.
 - **Demo Focus:** Isolating project dependencies with Python Virtual Environments (`venv`), protecting credentials with `.env` files, and writing automated `pytest` test suites.
 - **Topics Covered:**
   - Python Virtual Environments: Creating and activating `venv`, managing packages with `pip`.

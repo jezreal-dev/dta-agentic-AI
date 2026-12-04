@@ -1,4 +1,4 @@
-# Week 4: Python OOP & File Handling — Organizing the Engine
+# Week 4: Python OOP & File Handling
 
 > **Phase 1 — Building the Engine**  
 > **Official Courseware:** [`mudit-khetan/eComMART/Week 4`](https://github.com/mudit-khetan/eComMART/tree/main/Week%204)  
@@ -6,9 +6,9 @@
 
 ---
 
-## Why This Week Matters for Agentic AI
+## What We Cover This Week
 
-As an application grows, loose functions and global dictionaries turn into fragile "spaghetti code." Modern AI frameworks (like LangChain, CrewAI, and AWS Bedrock Agents) are built around **Object-Oriented Programming (OOP)**—where agents, tools, and catalogs are classes with clear state and methods. Meanwhile, **File Handling** lets your tools persist data and load configuration from JSON and CSV files.
+As an application grows, it helps to keep related data and behavior organized. This week introduces classes and objects, then uses file handling to read and write data such as JSON and CSV. These are useful building blocks for the catalog and tools in eComMART.
 
 ---
 

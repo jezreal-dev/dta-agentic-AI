@@ -1,4 +1,4 @@
-# Week 3: Python 3 Foundations — Giving the AI "Hands"
+# Week 3: Python 3 Foundations
 
 > **Phase 1 — Building the Engine**  
 > **Official Courseware:** [Week 3–6 Python Fundamentals Drive](https://drive.google.com/drive/folders/1UbHs_5Bv4EknTtKenINPyHCuyilTwhMn) · [Instructor Repo (`mudit-khetan/eComMART/week3`)](https://github.com/mudit-khetan/eComMART)  
@@ -6,9 +6,9 @@
 
 ---
 
-## Why This Week Matters for Agentic AI
+## What We Cover This Week
 
-An AI model (LLM) is just a brain—it cannot check inventory, compute discounts, or validate an order on its own. In Week 3, we build the deterministic Python functions ("hands") that accept inputs, handle bad data safely, and return structured **Dictionaries** (which map directly to JSON for LLM tool calling).
+We start writing small Python functions for tasks like checking inventory, calculating discounts, and validating orders. They take defined inputs and return predictable results, which will make them easier to connect to an AI tool later.
 
 ---
 

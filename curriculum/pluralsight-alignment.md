@@ -9,9 +9,7 @@
 
 ## Overview
 
-The **Agentic AI in Software Development Academy** blends two complementary learning modes:
-1. **Live Weekly Instructor-Led Sessions (Every Tuesday):** Applied case studies with the **eComMART AI Engineering Squad**, live coding demos, breakout activities, and weekly takeaway assignments.
-2. **Self-Paced Pluralsight Modules:** Assigned weekly on the Pluralsight Learning Channel to build deep conceptual and technical mastery ahead of and following each live Tuesday session.
+The course has a live class every Tuesday and self-paced Pluralsight modules. Our Tuesday tutor, **Mudit Khetan**, walks the cohort through the class material and shares resource links on Drive. The table below shows how I’ve matched the Pluralsight courses to the weekly topics and eComMART work.
 
 ---
 
@@ -23,13 +21,16 @@ The **Agentic AI in Software Development Academy** blends two complementary lear
 | **Serving in Agile Teams** | Week 2 | Scrum roles (`PO`, `SM`, `Developers`), Sprint ceremonies, slicing stories into tasks, WIP limits, shared ownership | Running Sprint 1 for Story 1.1 & Story 2.2, role-tagging tasks (`DEV`, `DATA`, `EVAL`, `QA`, `UX`, `SEC`), and PR code reviews | In Progress (~31.5%) |
 | **Python 3: The Big Picture** | Week 3 | Python's ecosystem, philosophy, use cases in automation, data processing, and AI application backends | Understanding how Python glue code connects data layers (`ProductCatalog`) with LLM tool calls | Assigned |
 | **Python 3 Fundamentals** | Weeks 3 – 6 | Data types, collections (`dict`, `list`), control flow, functions, OOP classes, file I/O, and unit testing | Building `check_stock()`, `counter_offer()`, BANT lead scoring, `ProductCatalog`, and SQLite persistence | Assigned |
-| **AWS Bedrock & Claude Agent Development** *(Upcoming Additions)* | Weeks 7 – 24 | Foundation models on AWS Bedrock, Anthropic Claude prompting, tool use, RAG knowledge bases, and multi-agent guardrails | Connecting the **Seller Agent** and **Buyer Agent** to Claude on AWS Bedrock with deterministic guardrails | Upcoming |
+| **AWS Certified Cloud Practitioner: Cloud Foundations and Compute** | Week 7 | Cloud concepts, AWS global infrastructure, core compute, storage, and networking | Understanding AWS foundations for hosting eComMART services | Study guide in repo |
+| **AWS Certified Cloud Practitioner: Deployment, Migration, and AI** | Week 8 | Deployment tools, migration services, analytics, AI services, security, and governance | Mapping AWS services to future eComMART deployment and AI milestones | Study guide in repo |
+| **AWS Certified Cloud Practitioner: Monitoring, Security, and Pricing** | Week 9 | Monitoring and logging, account security, governance, cost management, billing, and support | Applying AWS observability, identity, security, and cost concepts to the eComMART target architecture | Study guide in progress |
+| **AWS Bedrock & Claude Agent Development** *(Upcoming Additions)* | Weeks 11 – 24 | Foundation models on AWS Bedrock, Claude prompting, tool use, RAG knowledge bases, and multi-agent guardrails | Connecting the **Seller Agent** and **Buyer Agent** to Claude on AWS Bedrock with deterministic guardrails | Upcoming |
 
 ---
 
 ## Weekly Study Cadence
 
-To maximize retention and stay ahead on both the DTA Dashboard and Pluralsight Channel:
+This is the weekly rhythm I’m following:
 
 1. **Before Tuesday Live Class:**
    - Complete the assigned Pluralsight video modules for the week.

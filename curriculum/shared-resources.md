@@ -2,6 +2,7 @@
 
 > **Program:** DTA Agentic AI in Software Development Academy (Oct – Mar)  
 > **Cohort Schedule:** Live Sessions Every Tuesday  
+> **Tuesday Tutor:** Mudit Khetan leads our cohort classes and shares the course resource links on Drive.
 > **Master Academy Doc:** [Maximus Academy Resources](https://docs.google.com/document/d/1hWpe1vlRdq4M08aTkKT2W97X-5aU32LhKLkiDbafA3o/edit?usp=drivesdk)  
 > **Learner Support:** DTA Learners Portal Support Tickets · `dta@prunedge.com`  
 
@@ -37,7 +38,13 @@
 - **Official AWS & Course Documentation (Week 8):**
   - [Decoupling Microservices (AWS Prescriptive Guidance)](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-integrating-microservices/decouple-messaging.html)
   - [Course Demo Repo (`pluralsight-cloud`)](https://github.com/pluralsight-cloud/AWS-Certified-Cloud-Practitioner-CCP-CLF-C02)
+- **Official AWS Links (Week 9):**
+  - [AWS Health Dashboard](https://health.aws.amazon.com/health/status)
+  - [AWS Marketplace](https://aws.amazon.com/marketplace)
+  - [AWS Professional Services](https://aws.amazon.com/professional-services/)
+  - [AWS Activate for Startups](https://aws.amazon.com/startups#start)
+  - [Week 9 original study guide](../docs/week-09-aws-compute-storage-networking/README.md)
 - **Academy Guides (Maximus Academy Resources):**
   - **Week 07:** *AWS: Introduction* + Linux CLI → [`docs/week-07-linux-and-aws-foundations/README.md`](../docs/week-07-linux-and-aws-foundations/README.md)
   - **Week 08:** *AWS: Security Governance* → [`docs/week-08-aws-deployment-and-security/README.md`](../docs/week-08-aws-deployment-and-security/README.md)
-  - **Week 09:** *Core Compute, Storage & Networking* → [`docs/week-09-aws-compute-storage-networking/README.md`](../docs/week-09-aws-compute-storage-networking/README.md)
+  - **Week 09:** *Monitoring, Security & Pricing* → [`docs/week-09-aws-compute-storage-networking/README.md`](../docs/week-09-aws-compute-storage-networking/README.md)

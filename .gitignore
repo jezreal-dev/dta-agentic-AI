@@ -1,0 +1,51 @@
+# Windows / WSL Zone Identifier files
+*:Zone.Identifier
+*.Zone.Identifier
+
+# Local Third-Party Reference Materials (never pushed publicly)
+local-reference/
+
+# Office / Binary Source Files (Markdown-only policy)
+*.pptx
+*.docx
+*.pdf
+*.zip
+~$*
+
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Local Agent / Cloud Config Directories
+.agents/
+.aws/
+.codex/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Pytest / Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases (local development)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

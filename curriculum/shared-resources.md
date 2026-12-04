@@ -34,6 +34,9 @@
 - **Official AWS Documentation (Week 7):**
   - [Amazon EBS Volume Types](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volume-types.html)
   - [Amazon S3 Storage Classes](https://aws.amazon.com/s3/storage-classes/)
+- **Official AWS & Course Documentation (Week 8):**
+  - [Decoupling Microservices (AWS Prescriptive Guidance)](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-integrating-microservices/decouple-messaging.html)
+  - [Course Demo Repo (`pluralsight-cloud`)](https://github.com/pluralsight-cloud/AWS-Certified-Cloud-Practitioner-CCP-CLF-C02)
 - **Academy Guides (Maximus Academy Resources):**
   - **Week 07:** *AWS: Introduction* + Linux CLI → [`docs/week-07-linux-and-aws-foundations/README.md`](../docs/week-07-linux-and-aws-foundations/README.md)
   - **Week 08:** *AWS: Security Governance* → [`docs/week-08-aws-deployment-and-security/README.md`](../docs/week-08-aws-deployment-and-security/README.md)
